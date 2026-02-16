@@ -1,0 +1,162 @@
+{
+  "metadata": {
+    "college_name": "Shrimati Indira Gandhi College",
+    "academic_year": "2026",
+    "version": "1.0",
+    "last_updated": "2026-02-15",
+    "welcome_message": "Welcome to the College Admission Assistant! 🎓 I'm here to help you with all your admission queries for 2026. Feel free to ask me about courses, eligibility, application process, fees, dates, and more!",
+    "fallback_message": "I'm not sure I understood that correctly. Could you please rephrase your question? You can ask me about courses, eligibility criteria, application process, admission dates, fees, documents required, facilities, hostel, placements, or contact information.",
+    "quick_topics": [
+      "Available Courses",
+      "Eligibility Criteria",
+      "Application Process",
+      "Important Dates",
+      "Fee Structure",
+      "Required Documents"
+    ]
+  },
+  
+  "courses": [
+    {
+      "question": "What courses are available?",
+      "keywords": ["courses", "programs", "degree", "available courses", "ug", "pg", "undergraduate", "postgraduate"],
+      "answer": "Shrimati Indira Gandhi College offers a wide range of Undergraduate and Postgraduate programmes for 2026.\n\n**Undergraduate (UG) Programmes:**\n• B.Sc – Computer Science, Information Technology, Mathematics, Physics, Chemistry, Microbiology, Biochemistry\n• B.Sc – Fashion Technology & Costume Designing\n• B.Com, B.Com (CA), B.Com Bank Management\n• BBA (Business Administration)\n• BCA (Computer Applications)\n• B.A – English, Economics\n• B.Litt – Tamil\n\n**Postgraduate (PG) Programmes:**\n• M.Sc – Computer Science, Information Technology, Mathematics, Physics, Microbiology, Biochemistry\n• M.Com\n• MBA (Master of Business Administration)\n• M.A Tamil\n• MSW (Master of Social Work)\n• M.Sc Hospital Administration\n\nResearch programmes including M.Phil and Ph.D are available in selected departments.",
+      "category": "courses",
+      "related_links": ["https://www.sigc.edu/departments"]
+    },
+    {
+      "question": "Tell me about Computer Science programs",
+      "keywords": ["computer science", "bsc cs", "msc cs", "it course", "bca"],
+      "answer": "The Computer Science stream offers multiple programmes:\n\n• B.Sc Computer Science\n• B.Sc Information Technology\n• BCA (Bachelor of Computer Applications)\n• M.Sc Computer Science\n• M.Sc Information Technology\n\nThe programmes focus on programming, databases, software development, and emerging technologies with practical lab training and project work.",
+      "category": "courses"
+    },
+    {
+      "question": "What PG programs do you offer?",
+      "keywords": ["pg", "postgraduate", "masters", "msc", "mba", "mcom", "msw"],
+      "answer": "Postgraduate programmes available include:\n\n• M.Sc – Computer Science, IT, Mathematics, Physics, Microbiology, Biochemistry\n• M.Com\n• MBA\n• M.A Tamil\n• MSW (Social Work)\n• M.Sc Hospital Administration\n\nPG students gain research exposure, internships, and career-oriented training.",
+      "category": "courses"
+    }
+  ],
+
+  "eligibility": [
+    {
+      "question": "What is the eligibility criteria?",
+      "keywords": ["eligibility", "qualification", "requirements", "criteria", "marks required"],
+      "answer": "**For UG Programmes:**\n• Pass in Higher Secondary (10+2) from a recognized board\n• Science stream required for B.Sc programmes\n• Commerce/Any stream eligible for B.Com, BBA, BCA, and Arts programmes\n\n**For PG Programmes:**\n• Bachelor’s degree in the relevant discipline from a recognized university\n• Minimum qualifying marks as prescribed by Bharathidasan University\n\nAdmission is based on academic merit and university norms.",
+      "category": "eligibility"
+    }
+  ],
+
+  "application_process": [
+    {
+      "question": "How can I apply?",
+      "keywords": ["application", "apply", "form", "process", "registration"],
+      "answer": "Application to Shrimati Indira Gandhi College can be done online or offline:\n\n**Online:**\n1. Visit the official college website.\n2. Register using a valid email and mobile number.\n3. Fill the application form with personal, academic, and contact details.\n4. Upload scanned copies of required documents.\n5. Pay the application fee online.\n6. Submit the application and note the reference number.\n\n**Offline:**\n1. Collect the application form from the college admission office.\n2. Fill it carefully and attach the required documents.\n3. Submit the form along with the application fee at the college office.",
+      "category": "application_process",
+      "related_links": ["https://www.sigc.edu/admissions"]
+    }
+  ],
+
+  "important_dates": [
+    {
+      "question": "What are the important dates for admission?",
+      "keywords": ["dates", "schedule", "admission dates", "deadline", "last date"],
+      "answer": "**Admission Schedule 2026:**\n• Online Application Start Date: 1st March 2026\n• Last Date for Application Submission: 30th April 2026\n• Entrance Test / Merit List Declaration: 15th May 2026\n• Counseling / Admission Confirmation: 1st – 15th June 2026\n• Commencement of Classes: 1st July 2026",
+      "category": "important_dates"
+    }
+  ],
+
+  "fee_structure": [
+    {
+      "question": "What is the fee structure?",
+      "keywords": ["fees", "tuition", "cost", "charges", "fee structure"],
+      "answer": "**Approximate Fee Structure for 2026:**\n\n**Undergraduate Programmes:**\n• B.Sc / B.A / B.Com – ₹50,000 per year\n• BBA / BCA – ₹55,000 per year\n• Fashion Technology & Costume Designing – ₹60,000 per year\n\n**Postgraduate Programmes:**\n• M.Sc / M.A / M.Com – ₹60,000 per year\n• MBA – ₹1,20,000 per year\n• MSW / M.Sc Hospital Administration – ₹70,000 per year\n\n*Note: Fees are subject to revision and may include additional lab, library, and exam fees.*",
+      "category": "fee_structure"
+    }
+  ],
+
+  "required_documents": [
+    {
+      "question": "What documents are required?",
+      "keywords": ["documents", "papers", "required", "certificates", "documents list"],
+      "answer": "Applicants are required to submit the following documents:\n\n**For UG Programmes:**\n• Class 10 and 12 Mark Sheets & Certificates\n• Transfer Certificate (TC)\n• Conduct Certificate\n• Passport size photographs (4–6)\n• Identity Proof (Aadhar / Passport / Voter ID)\n\n**For PG Programmes:**\n• UG Degree Certificate and Mark Sheets\n• Transfer Certificate (TC)\n• Conduct Certificate\n• Passport size photographs (4–6)\n• Identity Proof (Aadhar / Passport / Voter ID)\n\n*Originals must be presented at the time of admission for verification.*",
+      "category": "required_documents"
+    }
+  ],
+
+  "hostel": [
+  {
+    "question": "Tell me about hostel facilities",
+    "keywords": ["hostel", "accommodation", "boarding", "mess", "residential", "dorm"],
+    "answer": "Shrimati Indira Gandhi College is a women's college and provides hostel facilities exclusively for female students.\n\n• Safe, secure hostel with 24x7 security and CCTV surveillance\n• Mess facilities with vegetarian\n• Wi-Fi enabled rooms and common study areas\n• Indoor recreation, library access, and activity rooms\n• Hostel admission is subject to availability, and fees are separate from tuition fees",
+    "category": "hostel"
+  }
+],
+
+"transport": [
+  {
+    "question": "What transport facilities are available?",
+    "keywords": ["transport", "bus", "shuttle", "college bus", "commute", "travel"],
+    "answer": "The college provides safe and dedicated transport facilities for female students:\n\n• Fleet of college buses covering major city routes\n• Female staff accompanying buses for added safety\n• GPS tracking and timely schedule for all routes\n• Affordable transport fees, payable separately from tuition fees",
+    "category": "transport"
+  }
+],
+
+"canteen": [
+  {
+    "question": "Tell me about the canteen facilities",
+    "keywords": ["canteen", "cafeteria", "food", "snacks", "mess", "dining"],
+    "answer": "Shrimati Indira Gandhi College has a hygienic canteen catering exclusively to female students:\n\n• Healthy meals, snacks, and beverages\n• Separate counters for vegetarian\n• Affordable pricing for students\n• Indoor and outdoor seating areas with clean and safe environment\n• Hygiene standards monitored regularly",
+    "category": "canteen"
+  }
+],
+
+"placement": [
+  {
+    "question": "Tell me about placement opportunities",
+    "keywords": ["placement", "internship", "job", "career", "recruitment", "training"],
+    "answer": "The college Placement Cell assists students with career opportunities:\n\n• Regular campus recruitment drives with reputed companies\n• Internship support for UG and PG students\n• Soft skills, aptitude, and interview training sessions\n• Alumni network to guide and mentor students\n• 80–90% placement record in top IT, BPO, finance, and core sectors",
+    "category": "placement"
+  }
+],
+"infrastructure": [
+  {
+    "question": "What is the campus size and environment like?",
+    "keywords": ["campus size", "campus environment", "area", "healthy ecosystem"],
+    "answer": "Shrimati Indira Gandhi College has a large campus spanning over 9.04 acres in the heart of the city. One‑third of the area is covered by buildings, and the rest is used for facilities that support learning beyond academics like sports, research, and student engagement, creating a growth hub for women. The environment nurtures knowledge, skills, and extracurricular development.",
+    "category": "campus_overview"
+  },
+  {
+    "question": "How many buildings and classrooms are there?",
+    "keywords": ["buildings", "classrooms", "infrastructure", "rooms"],
+    "answer": "The college has excellent infrastructure with 12 buildings, comprising 110 classrooms. There are 25 staff rooms with lift and ramp facilities, and 27 ICT‑enabled smart classrooms equipped with Interactive Flat Panels or Smart TVs. Language lab software with 100 licenses is also available.",
+    "category": "buildings_classrooms"
+  },
+  {
+    "question": "What facilities does SIGC have for practical learning?",
+    "keywords": ["labs", "practical learning", "equipment", "research facilities"],
+    "answer": "All departments at SIGC are well‑equipped with state‑of‑the‑art laboratories and equipment, allowing students to pursue hands‑on learning and research comfortably within the campus. The facilities support practical education beyond books.",
+    "category": "laboratories"
+  },
+  {
+    "question": "Tell me about digital learning and libraries",
+    "keywords": ["digital classrooms", "libraries", "internet", "IT resources"],
+    "answer": "Many classrooms are ICT enabled with projectors, Interactive Flat Panels, and Smart TVs to support digital learning. High‑speed internet access is available across classrooms, hostels, seminar halls, and libraries. The libraries are digitized with e‑resources and software such as SPSS, MATLAB, and ExploreNet, including support tools for students with low vision.",
+    "category": "digital_infrastructure"
+  },
+  {
+    "question": "What other infrastructure resources are available?",
+    "keywords": ["sports", "auditorium", "cafeteria", "council halls"],
+    "answer": "The campus includes indoor and outdoor sports complexes, closed and open‑air auditoriums, cafeterias, multiple computer labs, two libraries, and seminar and council halls. These facilities support both academic and extracurricular needs of students.",
+    "category": "additional_resources"
+  },
+  {
+    "question": "Does the college practice sustainability or eco‑friendly initiatives?",
+    "keywords": ["going green", "solar panels", "waste management", "rain water harvesting"],
+    "answer": "Shrimati Indira Gandhi College follows eco‑friendly practices. Solar panels supplement power requirements, LED bulbs reduce energy consumption, waste is properly segregated and disposed of, and rainwater harvesting systems are implemented. The campus promotes pollution control, reusable materials, and paperless communication.",
+    "category": "sustainability"
+  }
+]
+
+
+}
